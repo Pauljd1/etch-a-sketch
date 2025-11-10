@@ -8,6 +8,26 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  background-color: #7b68ee;
+  font-family: "Fredoka", sans-serif;
+}
+
+.main-content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1 {
+  margin-top: 130px;
+  font-weight: 700;
+  color: white;
+}
+
+h2 {
+  margin-top: 40px;
+  font-weight: 700;
+  color: white;
 }
 
 #container {
@@ -15,7 +35,8 @@ body {
   flex-wrap: wrap;
   width: 400px;
   height: 400px;
-  padding-top: 100px;
+  margin-top: 80px;
+  background-color: white;
 }
 
 .grid-cell {
@@ -23,4 +44,19 @@ body {
   height: calc(100% / 16);
   box-sizing: border-box;
   border: 1px solid #ccc;
+}
+
+button {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 20px;
+  margin-top: 20px;
 }
